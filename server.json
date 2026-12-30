@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.socialmediascraper-org/socialmediascraper-mcp",
+  "title": "Social Media Scraper MCP",
+  "description": "197 social media data APIs across 25 platforms via Social Media Scraper (socialmediascraper.org).",
+  "websiteUrl": "https://socialmediascraper.org/mcp/",
+  "repository": {
+    "url": "https://github.com/socialmediascraper-org/socialmediascraper-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "socialmediascraper-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SOCIALMEDIASCRAPER_API_KEY",
+          "description": "API key from https://socialmediascraper.org/",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

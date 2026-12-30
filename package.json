@@ -1,0 +1,48 @@
+{
+  "name": "socialmediascraper-mcp",
+  "version": "1.0.2",
+  "type": "module",
+  "description": "MCP installer & zero-dependency client config generator for Social Media Scraper (socialmediascraper.org/mcp) \u2014 197 social media data APIs across 25 platforms.",
+  "license": "MIT",
+  "homepage": "https://socialmediascraper.org/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/socialmediascraper-org/socialmediascraper-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/socialmediascraper-org/socialmediascraper-mcp/issues"
+  },
+  "author": {
+    "name": "Social Media Scraper",
+    "email": "support@socialmediascraper.org",
+    "url": "https://socialmediascraper.org/"
+  },
+  "bin": {
+    "socialmediascraper-mcp": "./bin.mjs"
+  },
+  "files": [
+    "bin.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node ./bin.mjs --help"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "socialmediascraper",
+    "claude-code",
+    "cursor",
+    "codex",
+    "tiktok-mcp",
+    "instagram-mcp",
+    "youtube-transcript-mcp",
+    "ad-library-mcp"
+  ],
+  "dependencies": {},
+  "mcpName": "io.github.socialmediascraper-org/socialmediascraper-mcp"
+}
