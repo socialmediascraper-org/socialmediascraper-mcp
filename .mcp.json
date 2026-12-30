@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "socialmediascraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "socialmediascraper-mcp"
+      ],
+      "env": {
+        "SMS_API_KEY": "${SMS_API_KEY}"
+      }
+    }
+  }
+}
